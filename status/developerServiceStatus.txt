@@ -1,8 +1,8 @@
-:large_yellow_circle: App Store - Advanced Commerce API - Issue
-:large_yellow_circle: App Store - In-App Purchases - Issue
-:large_yellow_circle: App Store - Receipt Verification - Issue
-:large_yellow_circle: App Store - Server APIs - Issue
-:large_yellow_circle: App Store - Server Notifications - Issue
-:large_yellow_circle: App Store Connect - 1 Issue, 1 Resolved Performance
-:large_yellow_circle: App Store Connect - TestFlight - Issue
+:large_green_circle: App Store - Advanced Commerce API - Resolved Issue
+:large_green_circle: App Store - In-App Purchases - Resolved Issue
+:large_green_circle: App Store - Receipt Verification - Resolved Issue
+:large_green_circle: App Store - Server APIs - Resolved Issue
+:large_green_circle: App Store - Server Notifications - Resolved Issue
+:large_green_circle: App Store Connect - 1 Resolved Issue, 1 Resolved Performance
+:large_green_circle: App Store Connect - TestFlight - Resolved Issue
 :large_green_circle: Xcode Cloud - Resolved Issue
