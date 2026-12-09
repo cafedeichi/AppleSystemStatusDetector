@@ -3,5 +3,6 @@
 :large_yellow_circle: App Store - Receipt Verification - Issue
 :large_yellow_circle: App Store - Server APIs - Issue
 :large_yellow_circle: App Store - Server Notifications - Issue
-:large_green_circle: App Store Connect - Resolved Performance
+:large_yellow_circle: App Store Connect - 1 Issue, 1 Resolved Performance
+:large_yellow_circle: App Store Connect - TestFlight - Issue
 :large_green_circle: Xcode Cloud - Resolved Issue
