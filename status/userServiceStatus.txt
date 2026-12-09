@@ -1,5 +1,5 @@
 :large_green_circle: App Store - Resolved Outage
-:large_green_circle: Podcasts - Resolved Outage
+:large_yellow_circle: Podcasts - 1 Performance, 1 Resolved Outage
 :large_green_circle: Apple Music - Resolved Outage
 :large_green_circle: Apple TV - Resolved Outage
 :large_green_circle: iTunes Store - Resolved Outage
