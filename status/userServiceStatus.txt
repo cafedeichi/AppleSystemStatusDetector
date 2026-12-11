@@ -1,6 +1,2 @@
-:large_green_circle: App Store - Resolved Outage
 :large_green_circle: Maps Search - Resolved Issue
-:large_green_circle: Podcasts - 1 Resolved Outage, 1 Resolved Performance
-:large_green_circle: Apple Music - Resolved Outage
-:large_green_circle: Apple TV - Resolved Outage
-:large_green_circle: iTunes Store - Resolved Outage
+:large_green_circle: Podcasts - Resolved Performance
